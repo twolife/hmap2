@@ -30,7 +30,7 @@ int bitbytes;
 int bitlongs;
 
 qboolean fastvis;
-qboolean verbose;
+static qboolean verbose;
 qboolean rvis;
 qboolean noreuse;
 

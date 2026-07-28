@@ -14,7 +14,19 @@
 
 #ifndef __BYTEBOOL__
 #define __BYTEBOOL__
-typedef enum {false, true} qboolean;
+
+typedef int qboolean;
+#undef true
+#undef false
+#if defined __STDC_VERSION__ && (__STDC_VERSION__ >= 199901L)
+#include <stdbool.h>
+#else
+enum {
+    false = 0,
+    true  = 1
+};
+#endif
+
 typedef unsigned char byte;
 #endif
 

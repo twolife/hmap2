@@ -8,7 +8,7 @@
 
 qboolean	lightvis;
 qboolean	relight;
-qboolean	verbose;
+static qboolean	verbose;
 
 int			extrasamplesbit;	// power of 2 extra sampling (0 = 1x1 sampling, 1 = 2x2 sampling, 2 = 4x4 sampling, etc)
 vec_t		extrasamplesscale;	// 1.0 / pointspersample (extrasamples related)
